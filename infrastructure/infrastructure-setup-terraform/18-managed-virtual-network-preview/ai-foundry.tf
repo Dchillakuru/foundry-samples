@@ -146,8 +146,9 @@ resource "azapi_resource" "managed_network" {
   body = {
     properties = {
       managedNetwork = {
-        isolationMode      = "AllowInternetOutbound"
-        managedNetworkKind = "V2"
+        isolationMode       = "AllowInternetOutbound"
+        managedNetworkKind  = "V2"
+        provisionNetworkNow = true
       }
     }
   }
